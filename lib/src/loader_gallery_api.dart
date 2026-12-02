@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'loaders/bouncing_ball_loader.dart';
 import 'loaders/bouncing_dots_loader.dart';

@@ -25,7 +25,7 @@ Or add it manually to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  loader_gallery: ^0.1.2
+  loader_gallery: ^0.1.3
 ```
 
 Then run:

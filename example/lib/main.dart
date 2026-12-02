@@ -1,5 +1,5 @@
-import 'package:flutter/widgets.dart';
 import 'package:loader_gallery/loader_gallery.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const LoaderGalleryExampleApp());

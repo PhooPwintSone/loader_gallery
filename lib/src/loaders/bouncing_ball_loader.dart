@@ -1,4 +1,4 @@
-import 'package:flutter/widgets.dart';
+import 'package:material_ui/material_ui.dart';
 
 class BouncingBallLoader extends StatefulWidget {
   final Color color;
@@ -7,7 +7,7 @@ class BouncingBallLoader extends StatefulWidget {
 
   const BouncingBallLoader({
     super.key,
-    this.color = const Color(0xFFFFFFFF),
+    this.color = Colors.white,
     this.size = 30.0,
     // A faster duration creates a more energetic, realistic bounce
     this.duration = const Duration(milliseconds: 800),

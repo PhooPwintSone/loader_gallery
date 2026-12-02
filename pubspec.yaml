@@ -1,6 +1,6 @@
 name: loader_gallery
 description: A collection of beautiful and customizable loading animations for Flutter.
-version: 0.1.2
+version: 0.1.3
 
 homepage: https://github.com/PhooPwintSone/loader_gallery
 repository: https://github.com/PhooPwintSone/loader_gallery
@@ -12,6 +12,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.12.0
 
 dev_dependencies:
   flutter_test:

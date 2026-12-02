@@ -1,3 +1,7 @@
+## 0.1.3
+
+- Replaced deprecated `package:flutter/widgets.dart` imports with `package:material_ui/material_ui.dart` for full Flutter 3.50+ compatibility.
+
 ## 0.1.2
 
 - Replaced deprecated `package:flutter/material.dart` imports with `package:flutter/widgets.dart` for full Flutter 3.50+ compatibility.
