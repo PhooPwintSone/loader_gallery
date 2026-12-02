@@ -1,13 +1,14 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class EqualizerLoader extends StatefulWidget {
   final Color color;
-  final double size; // Represents the maximum height of the bars
+  final double size;
+  // Represents the maximum height of the bars
   final Duration duration;
 
   const EqualizerLoader({
     super.key,
-    this.color = Colors.white,
+    this.color = const Color(0xFFFFFFFF),
     this.size = 40.0,
     this.duration = const Duration(milliseconds: 1000),
   });

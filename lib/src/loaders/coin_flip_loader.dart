@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class CoinFlipLoader extends StatefulWidget {
   final Color color;
@@ -10,8 +10,8 @@ class CoinFlipLoader extends StatefulWidget {
 
   const CoinFlipLoader({
     super.key,
-    this.color = Colors.white,
-    this.edgeColor = Colors.amber,
+    this.color = const Color(0xFFFFFFFF),
+    this.edgeColor = const Color(0xFFFFC107),
     this.size = 50.0,
     this.duration = const Duration(milliseconds: 1000),
   });

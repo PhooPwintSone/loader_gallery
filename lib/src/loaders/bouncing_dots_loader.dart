@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class BouncingDotsLoader extends StatefulWidget {
   final Color color;
@@ -7,7 +7,7 @@ class BouncingDotsLoader extends StatefulWidget {
 
   const BouncingDotsLoader({
     super.key,
-    this.color = Colors.white,
+    this.color = const Color(0xFFFFFFFF),
     this.size = 12.0,
     this.duration = const Duration(milliseconds: 1200),
   });

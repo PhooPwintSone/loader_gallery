@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class DoubleBounceLoader extends StatefulWidget {
   final Color color;
@@ -7,7 +7,7 @@ class DoubleBounceLoader extends StatefulWidget {
 
   const DoubleBounceLoader({
     super.key,
-    this.color = Colors.white,
+    this.color = const Color(0xFFFFFFFF),
     this.size = 60.0,
     this.duration = const Duration(milliseconds: 2000),
   });

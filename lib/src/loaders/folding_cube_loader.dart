@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class FoldingCubeLoader extends StatefulWidget {
   final Color color;
@@ -9,7 +9,7 @@ class FoldingCubeLoader extends StatefulWidget {
 
   const FoldingCubeLoader({
     super.key,
-    this.color = Colors.white,
+    this.color = const Color(0xFFFFFFFF),
     this.size = 50.0,
     this.duration = const Duration(milliseconds: 2400),
   });

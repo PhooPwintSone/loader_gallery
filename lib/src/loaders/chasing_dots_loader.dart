@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class ChasingDotsLoader extends StatefulWidget {
   final Color color;
@@ -9,7 +9,7 @@ class ChasingDotsLoader extends StatefulWidget {
 
   const ChasingDotsLoader({
     super.key,
-    this.color = Colors.white,
+    this.color = const Color(0xFFFFFFFF),
     this.size = 50.0,
     this.duration = const Duration(milliseconds: 1500),
   });

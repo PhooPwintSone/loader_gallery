@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class DualRingLoader extends StatefulWidget {
   final Color color;
@@ -10,7 +10,7 @@ class DualRingLoader extends StatefulWidget {
 
   const DualRingLoader({
     super.key,
-    this.color = Colors.white,
+    this.color = const Color(0xFFFFFFFF),
     this.size = 50.0,
     this.strokeWidth = 5.0,
     this.duration = const Duration(milliseconds: 1200),
